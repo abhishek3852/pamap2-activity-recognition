@@ -18,6 +18,9 @@ Leave-One-Subject-Out cross-validation (train on 7 subjects, test on the 8th)
 
 Mean macro F1-score: 0.836 across 8 subjects (range 0.746–0.917)
 
+
+<img width="788" height="701" alt="image" src="https://github.com/user-attachments/assets/f6ea60de-46b2-42b1-bdc9-884c11e4ff26" />
+
 ## Tools
 Python, Pandas, NumPy, Scikit-learn
 
@@ -26,4 +29,3 @@ Python, Pandas, NumPy, Scikit-learn
 - Place it in the `PAMAP2_Dataset/Protocol` folder
 - Run `project_file.ipynb`
 
-<img width="788" height="701" alt="image" src="https://github.com/user-attachments/assets/f6ea60de-46b2-42b1-bdc9-884c11e4ff26" />
