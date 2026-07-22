@@ -1,2 +1,19 @@
-# pamap2-activity-recognition
-Human Activity Recognition on the PAMAP2 dataset using Python and Scikit-learn — sensor data cleaning, feature engineering, and Random Forest classification with leave-one-subject-out cross-validation.
+# Wearable Activity Recognition with Leave-One-Subject-Out Transfer
+
+## Overview
+Predicts physical activities (walking, running, sitting, etc.) from wearable motion-sensor data using the PAMAP2 dataset. The model is validated with leave-one-subject-out cross-validation, so it's tested on people it never trained on — a realistic measure of how it generalizes.
+
+## Dataset
+PAMAP2 Physical Activity Monitoring dataset (UCI) — IMU sensors (hand, chest, ankle) + heart rate across 8 subjects.
+
+## Approach
+
+Loaded and cleaned ~2.8M rows of raw sensor data (removed missing values)
+Segmented signals into windows of 500 samples
+Feature engineering: mean and standard deviation per sensor channel per window
+Random Forest classifier
+Leave-One-Subject-Out cross-validation (train on 7 subjects, test on the 8th)
+
+## Results
+
+Mean macro F1-score: 0.836 across 8 subjects (range 0.746–0.917)
