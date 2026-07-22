@@ -17,3 +17,12 @@ Leave-One-Subject-Out cross-validation (train on 7 subjects, test on the 8th)
 ## Results
 
 Mean macro F1-score: 0.836 across 8 subjects (range 0.746–0.917)
+
+## Tools
+Python, Pandas, NumPy, Scikit-learn
+
+## How to run
+
+Download the PAMAP2 dataset from UCI
+Place it in the PAMAP2_Dataset/Protocol folder
+Run project_file.ipynb
