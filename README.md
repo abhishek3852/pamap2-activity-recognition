@@ -25,3 +25,5 @@ Python, Pandas, NumPy, Scikit-learn
 - Download the PAMAP2 dataset from UCI
 - Place it in the `PAMAP2_Dataset/Protocol` folder
 - Run `project_file.ipynb`
+
+<img width="788" height="701" alt="image" src="https://github.com/user-attachments/assets/f6ea60de-46b2-42b1-bdc9-884c11e4ff26" />
