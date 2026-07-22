@@ -1,10 +1,10 @@
 # Wearable Activity Recognition with Leave-One-Subject-Out Transfer
 
 ## Overview
-Predicts physical activities (walking, running, sitting, etc.) from wearable motion-sensor data using the PAMAP2 dataset. The model is validated with leave-one-subject-out cross-validation, so it's tested on people it never trained on — a realistic measure of how it generalizes.
+Predicts physical activities (walking, running, sitting, etc.) from wearable motion sensor data using the PAMAP2 dataset. The model is validated with leave-one-subject-out cross-validation, so it's tested on people it never trained on, as a realistic measure of how it generalises.
 
 ## Dataset
-PAMAP2 Physical Activity Monitoring dataset (UCI) — IMU sensors (hand, chest, ankle) + heart rate across 8 subjects.
+PAMAP2 Physical Activity Monitoring dataset (UCI) IMU sensors (hand, chest, ankle) + heart rate across 8 subjects.
 
 ## Approach
 
